@@ -1,0 +1,113 @@
+{
+  "privesc": {
+    "suid": {
+      "gasite": 6,
+      "risc_mare": 2,
+      "risc": [
+        "/usr/bin/awk",
+        "/usr/bin/python3"
+      ]
+    },
+    "sudo": {
+      "gasite": 2,
+      "risc_mare": 1,
+      "risc": [
+        "/usr/bin/python3"
+      ]
+    },
+    "cron": {
+      "gasite": 2,
+      "risc_mare": 0
+    },
+    "utilizatori_implicati": [
+      "dev",
+      "root"
+    ],
+    "suid_noi": [
+      "/usr/bin/awk",
+      "/usr/bin/python3"
+    ]
+  },
+  "aparare": {
+    "esecuri_pe_ip": {
+      "198.51.100.23": 12,
+      "203.0.113.77": 1
+    },
+    "suspecti": {
+      "198.51.100.23": 12
+    }
+  },
+  "windows": {
+    "procese_suspecte": [
+      {
+        "pid": 2810,
+        "nume": "python.exe",
+        "user": "dev",
+        "cale": "C:\\Users\\dev\\AppData\\Local\\Temp\\python.exe"
+      },
+      {
+        "pid": 3990,
+        "nume": "winlogon.exe",
+        "user": "dev",
+        "cale": "C:\\Users\\dev\\AppData\\Roaming\\winlogon.exe"
+      }
+    ],
+    "alarme": [
+      {
+        "id": 4625,
+        "nivel": "warning",
+        "sursa": "Security",
+        "cont": "administrator",
+        "mesaj": "An account failed to log on"
+      },
+      {
+        "id": 4625,
+        "nivel": "warning",
+        "sursa": "Security",
+        "cont": "administrator",
+        "mesaj": "An account failed to log on"
+      },
+      {
+        "id": 7045,
+        "nivel": "warning",
+        "sursa": "System",
+        "cont": "SYSTEM",
+        "mesaj": "A service was installed: UpdaterSvc"
+      },
+      {
+        "id": 1102,
+        "nivel": "critical",
+        "sursa": "Security",
+        "cont": "dev",
+        "mesaj": "The audit log was cleared"
+      }
+    ]
+  },
+  "forensics": [
+    {
+      "nume": "captura.png",
+      "tip": "PNG",
+      "sha256": "e7e4027ec52bfb5d"
+    },
+    {
+      "nume": "citeste.txt",
+      "tip": "necunoscut",
+      "sha256": "d09fca67b43f3442"
+    },
+    {
+      "nume": "export.zip",
+      "tip": "ZIP",
+      "sha256": "1f7d9c525fe57fb2"
+    },
+    {
+      "nume": "jurnal.pdf",
+      "tip": "PDF",
+      "sha256": "38af964790f458cd"
+    },
+    {
+      "nume": "poza.gif",
+      "tip": "GIF",
+      "sha256": "ae9d6e5474838168"
+    }
+  ]
+}

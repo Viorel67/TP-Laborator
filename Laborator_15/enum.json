@@ -1,0 +1,29 @@
+{
+  "suid": {
+    "gasite": 6,
+    "risc_mare": 2,
+    "risc": [
+      "/usr/bin/awk",
+      "/usr/bin/python3"
+    ]
+  },
+  "sudo": {
+    "gasite": 2,
+    "risc_mare": 1,
+    "risc": [
+      "/usr/bin/python3"
+    ]
+  },
+  "cron": {
+    "gasite": 2,
+    "risc_mare": 0
+  },
+  "utilizatori_implicati": [
+    "dev",
+    "root"
+  ],
+  "suid_noi": [
+    "/usr/bin/awk",
+    "/usr/bin/python3"
+  ]
+}
